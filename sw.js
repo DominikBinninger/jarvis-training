@@ -1,7 +1,7 @@
 const scope=self.registration.scope
 const prefix="jarvis:"+scope+":"
-const cache=prefix+"bdb0734a743d60f6"
-const assets=["index-C8dHdmWB.css","index-CqLQHGrY.js","icon-180.png","icon-192.png","icon-512.png","index.html","j.svg","manifest.webmanifest","terminal.svg"].map(path=>new URL(path,scope).href)
+const cache=prefix+"8e3c31052999c7e3"
+const assets=["icon-180.png","icon-192.png","icon-512.png","index-HVl63Z59.css","index-zXtebDOD.js","index.html","j.svg","manifest.webmanifest","terminal.svg"].map(path=>new URL(path,scope).href)
 self.addEventListener('install',event=>event.waitUntil(
  caches.open(cache).then(store=>store.addAll(assets.map(url=>new Request(url,{cache:"reload"}))))
 ))
